@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-11-28T18:40:41.068Z",
+  "syncedAt": "2026-11-29T21:57:36.156Z",
   "releases": [
+    {
+      "tag": "v1.6.9_snow-shot",
+      "version": "1.6.9",
+      "name": "Snow Shot 1.6.9",
+      "publishedAt": "2026-11-29T21:37:48Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.6.9_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 新增可自定义的轮盘菜单，可用快捷键或鼠标手势在指针处打开，快速启动常用工具。\n- 快捷键和鼠标操作发生冲突时，设置页会标出冲突，可就地处理。\n- Windows 下将截图方式设为「自动」时，应用会根据每台显示器的 HDR 状态选择截图方式。\n- 编辑矩形滤镜时会显示边框，调整位置和大小更方便。\n- Windows 安装程序使用新版文件夹选择窗口。macOS 终端安装完成后会正确推出磁盘映像。",
+        "en": "- Open the customizable Wheel Menu at your pointer with a shortcut or mouse gesture to launch your favorite tools.\n- Resolve shortcut and mouse gesture conflicts directly in Settings.\n- In Auto mode on Windows, Snow Shot chooses a capture method for each display based on its HDR setting.\n- Rectangle filters show an outline while you edit them, making them easier to move and resize.\n- The Windows installer now uses a modern folder picker. The macOS terminal installer ejects its disk image after installation."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.6.8_snow-shot",
       "version": "1.6.8",
