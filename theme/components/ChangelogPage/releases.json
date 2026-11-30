@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-11-29T21:57:36.156Z",
+  "syncedAt": "2026-11-30T23:50:44.751Z",
   "releases": [
+    {
+      "tag": "v1.7.0_snow-shot",
+      "version": "1.7.0",
+      "name": "Snow Shot 1.7.0",
+      "publishedAt": "2026-11-30T23:31:42Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.7.0_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 图片编辑新增水平和垂直裁剪、扩展工具。拖动即可移除一整条区域，或插入一条以取样颜色填充的区域。操作支持撤销。\n- 截图新增背景模糊效果。添加和减去截图区域的快捷键也可以分别设置。\n- 调整标注样式时可实时预览效果。从截图历史重新编辑时，可以手动重选区域。\n- Windows 和 macOS 截图启动更快。滤镜、智能擦除和图片导出也更流畅。\n- 滚动截图的裁剪线会跟随实时预览，跟随鼠标录屏的边框会与实际录制区域对齐。\n- 现在默认双击即可关闭贴图。",
+        "en": "- Drag to remove a horizontal or vertical strip from an image or insert one filled with a sampled color. Both edits support undo.\n- Blur the background of a screenshot and set separate shortcuts for adding and subtracting capture regions.\n- Preview annotation styles as you adjust them. You can also select a new region when reopening a screenshot from history.\n- Screenshots start faster on Windows and macOS. Filters, Smart Eraser, and image exports are also faster.\n- Trim guides follow the live scrolling capture preview, and the Follow Mouse recording outline matches the recorded area.\n- Double-click a pinned image to close it by default."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.6.9_snow-shot",
       "version": "1.6.9",
