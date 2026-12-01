@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-11-30T23:50:44.751Z",
+  "syncedAt": "2026-12-01T18:53:41.236Z",
   "releases": [
+    {
+      "tag": "v1.7.1_snow-shot",
+      "version": "1.7.1",
+      "name": "Snow Shot 1.7.1",
+      "publishedAt": "2026-12-01T18:34:42Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.7.1_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 水印支持多行文字，可以调整样式并实时预览。\n- 截图可直接在图片编辑器中打开。分组工具按钮会显示当前选中的工具。\n- 贴图支持自定义边框宽度，批量关闭和锁定更一致。裁剪后的贴图也能在可见区域旁打开快捷文字工具栏。\n- 改善了 Windows 4K 录屏的流畅度。设置快捷键时，轻按修饰键会继续停留在输入框。\n- Windows 资源管理器右键菜单可以将 Snow Shot 操作归到同一个子菜单。以管理员身份重启后，主窗口也能正常显示。\n- 修复了文字识别的复制快捷键。现在可以为标注重新分配 `Ctrl+Shift+Z`。",
+        "en": "- Add multiline text to watermarks, adjust its style, and preview changes as you work.\n- Open screenshots directly in the image editor. Grouped toolbar buttons now show the active tool.\n- Set a custom border width for pinned images. Closing and locking multiple pins works more consistently, and the quick text toolbar appears beside the visible part of a cropped pin.\n- Windows 4K recording is smoother. When setting a keyboard shortcut, tapping a modifier key keeps focus on the shortcut field.\n- Optionally group Snow Shot actions in a Windows File Explorer submenu. The main window also opens correctly after restarting as administrator.\n- The text recognition copy shortcut works again, and you can now reassign `Ctrl+Shift+Z` for annotations."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.7.0_snow-shot",
       "version": "1.7.0",
