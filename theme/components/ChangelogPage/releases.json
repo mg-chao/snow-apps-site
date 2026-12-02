@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-01T18:53:41.236Z",
+  "syncedAt": "2026-12-02T21:45:00.615Z",
   "releases": [
+    {
+      "tag": "v1.7.3_snow-shot",
+      "version": "1.7.3",
+      "name": "Snow Shot 1.7.3",
+      "publishedAt": "2026-12-02T21:24:41Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.7.3_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 支持单独录制麦克风或系统声音，并保存为 M4A。屏幕录制默认使用 24 帧/秒，录制效果中的播放进度条可以调整大小。\n- 标注工具新增可自定义的对勾和叉号，更新了工具栏图标，并支持通过弹出滑块调整选区效果。\n- 自定义 AI 模型设置新增 Kimi、Gemini 和 GLM。\n- 改进了缩放时的文字布局和多行水印预览，修复了裁剪贴图后误弹出右键菜单的问题。\n- 修复了 macOS 截图工具偶尔收不到点击的问题。裁剪录屏后，保存窗口会显示在录屏窗口上方。",
+        "en": "- Record microphone or system audio on its own and save it as M4A. Screen recording defaults to 24 fps, and you can resize the playback progress bar in recording effects.\n- Add customizable check marks and crosses to annotations. The toolbar has refreshed icons, and pop-up sliders let you adjust selection effects.\n- Set up Kimi, Gemini, or GLM in custom AI model settings.\n- Text stays laid out correctly when zooming, watermark previews keep their line breaks, and cropping a pinned image no longer opens the context menu.\n- Fixed missed clicks in macOS capture tools. The save dialog now appears above the recording window after trimming a recording."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.7.1_snow-shot",
       "version": "1.7.1",
