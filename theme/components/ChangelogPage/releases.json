@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-02T21:45:00.615Z",
+  "syncedAt": "2026-12-03T23:30:27.084Z",
   "releases": [
+    {
+      "tag": "v1.7.4_snow-shot",
+      "version": "1.7.4",
+      "name": "Snow Shot 1.7.4",
+      "publishedAt": "2026-12-03T23:10:59Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.7.4_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 截图历史和贴图管理新增网格视图，还可以选中多张截图或贴图一次导出。\n- 贴图导出时可以选择是否应用透明度、缩放和图像变换。贴图和截图放大镜也新增了清晰像素选项。\n- 裁剪录屏后可导出为 MP4、GIF、APNG 或 WebP。离线导出更快，支持透明的格式会保留透明区域。\n- 简化了录屏工具栏和设置，可直接在录屏工具栏选择摄像头画面形状。Windows 录屏工具栏会避开任务栏。\n- 截图导出时可播放快门声。改进了通知文字换行，以及图片编辑器和工具栏的交互。",
+        "en": "- Browse screenshot history and pinned images in a grid and export multiple selected items at once.\n- Choose whether to apply opacity, scaling, and image transforms when exporting pinned images. A sharp pixel mode is available for pinned images and the capture magnifier.\n- Export trimmed recordings as MP4, GIF, APNG, or WebP. Offline exports are faster and preserve transparency in formats that support it.\n- Choose the webcam shape directly from the streamlined recording toolbar. On Windows, the toolbar stays clear of the taskbar.\n- Play an optional shutter sound when exporting a screenshot. Notifications wrap text better, and the image editor and toolbars respond more reliably."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.7.3_snow-shot",
       "version": "1.7.3",
