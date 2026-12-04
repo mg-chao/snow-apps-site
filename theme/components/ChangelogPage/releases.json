@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-03T23:30:27.084Z",
+  "syncedAt": "2026-12-04T17:37:12.385Z",
   "releases": [
+    {
+      "tag": "v1.7.6_snow-shot",
+      "version": "1.7.6",
+      "name": "Snow Shot 1.7.6",
+      "publishedAt": "2026-12-04T17:17:05Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.7.6_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 截图翻译结果可以直接编辑。翻译窗口记住文字大小，使用划词翻译时也不会打断当前选区。\n- 本地文字识别新增俄语和韩语模型，改进了识别结果的排版，以及深色背景上的文字填充效果。\n- 截图历史和贴图管理支持将选中的多张图片一起拖到其他应用，也可以拖入图片编辑器打开。\n- 截图上传成功后会关闭截图界面。贴图也可以设置为在导出成功后自动关闭。\n- 截图和图片编辑器中的模糊、像素化等隐私工具统一归入「马赛克」，更容易找到。",
+        "en": "- Edit screenshot translations directly. Translation windows remember your text size, and translating selected text preserves the current selection.\n- Local text recognition now supports Russian and Korean. Recognized text is laid out more accurately, and text replacement handles dark backgrounds better.\n- Drag multiple selected images from screenshot history or pinned-image management into another app. You can also drop images into the image editor to open them.\n- The capture window closes after a successful cloud upload. Pinned images can also close automatically after a successful export.\n- Blur and pixelation are easier to find under Mosaic in the capture and image editors."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.7.4_snow-shot",
       "version": "1.7.4",
