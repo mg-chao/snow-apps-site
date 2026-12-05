@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-04T17:37:12.385Z",
+  "syncedAt": "2026-12-05T18:44:51.526Z",
   "releases": [
+    {
+      "tag": "v1.7.7_snow-shot",
+      "version": "1.7.7",
+      "name": "Snow Shot 1.7.7",
+      "publishedAt": "2026-12-05T18:25:28Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.7.7_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 截图新增静默执行。复制、贴图、快速保存和复制识别文字都可以在后台完成，并可单独设置例外。\n- 滚动截图可直接在工具栏选择是否将工具栏和缩略图纳入截图，方便远程桌面用户保留这些控件。拖动选区更精准，松开鼠标即可继续捕获。\n- 修复 macOS 权限引导在切换窗口后找不到「系统设置」的问题，并补全了序号标注工具栏的翻译。",
+        "en": "- Copy, pin, quick save, and copying recognized text can now run in the background, with exceptions you can set for each action.\n- Choose whether scrolling screenshots include the toolbar and preview, so you can keep those controls visible in Remote Desktop. Drag more precisely and release the mouse to resume capture.\n- Fixed the macOS permissions guide losing track of System Settings when switching windows. Added missing translations for the numbered annotation toolbar."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.7.6_snow-shot",
       "version": "1.7.6",
