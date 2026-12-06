@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-05T18:44:51.526Z",
+  "syncedAt": "2026-12-06T15:32:40.839Z",
   "releases": [
+    {
+      "tag": "v1.7.8_snow-shot",
+      "version": "1.7.8",
+      "name": "Snow Shot 1.7.8",
+      "publishedAt": "2026-12-06T15:12:17Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.7.8_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 录屏中的鼠标轨迹等效果会更准确地跟随指针，录制区域跟随鼠标移动时也能保持对齐。可在录屏设置中调整鼠标效果帧率。\n- Windows 实时窗口贴图打开预览时更快，裁剪和旋转也更顺畅。高分屏上，小贴图的操作按钮显示更稳定。\n- 截图工具栏调整大小后，工具组弹窗也会随之缩放。",
+        "en": "- Cursor trails and other mouse effects stay aligned when the recording area follows the pointer. You can adjust the mouse effects frame rate in recording settings.\n- Live window pins on Windows open faster and respond more smoothly to cropping and rotation. Controls on small pins display more reliably on high-DPI screens.\n- Screenshot tool group popups now scale with the toolbar."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.7.7_snow-shot",
       "version": "1.7.7",
