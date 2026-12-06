@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-06T15:32:40.839Z",
+  "syncedAt": "2026-12-06T20:02:45.680Z",
   "releases": [
+    {
+      "tag": "v1.7.9_snow-shot",
+      "version": "1.7.9",
+      "name": "Snow Shot 1.7.9",
+      "publishedAt": "2026-12-06T19:43:01Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.7.9_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 修复录屏时鼠标轨迹在指针移出录制区域后被截断的问题。移动或调整录制区域时，轨迹也能保持对齐。\n- 滚动截图生成的图片如果过大，会停止拼接并提示原因。\n- 更新了 Windows 版用于验证更新包签名的组件。",
+        "en": "- Fixed cursor trails being cut off when the pointer moves outside the recording area. Trails also stay aligned when you move or resize the area.\n- Scrolling capture now stops and shows a message if the stitched image is too large.\n- Updated the component that verifies update signatures on Windows."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.7.8_snow-shot",
       "version": "1.7.8",
