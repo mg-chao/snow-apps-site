@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-06T20:02:45.680Z",
+  "syncedAt": "2026-12-07T17:11:47.032Z",
   "releases": [
+    {
+      "tag": "v1.8.0_snow-shot",
+      "version": "1.8.0",
+      "name": "Snow Shot 1.8.0",
+      "publishedAt": "2026-12-07T16:52:23Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.8.0_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 统一了 Windows 和 macOS 上主窗口及多个工具窗口的标题栏和窗口按钮。macOS 上使用系统原生的红黄绿按钮。\n- 如果从 DMG 安装后仍遇到 macOS 安全提示，安装脚本现在可用 `--repair` 修复现有应用，无需重新安装或重签名。",
+        "en": "- The main window and several tool windows now use consistent title bars and window controls on Windows and macOS. On Mac, they use the native red, yellow, and green buttons.\n- If macOS still shows a security warning after you install from a DMG, the installer script can now repair the existing app with `--repair`, without reinstalling or re-signing it."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.7.9_snow-shot",
       "version": "1.7.9",
