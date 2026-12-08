@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-07T17:11:47.032Z",
+  "syncedAt": "2026-12-08T22:52:20.387Z",
   "releases": [
+    {
+      "tag": "v1.8.1_snow-shot",
+      "version": "1.8.1",
+      "name": "Snow Shot 1.8.1",
+      "publishedAt": "2026-12-08T22:32:22Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.8.1_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- MP4 录屏导出新增压缩选项。选择更高的压缩档位可以减小文件，导出时间可能更长。\n- 现在可以保存更大、更长的截图。修复了截图历史中超宽或超高的缩略图难以选中的问题。\n- 修复了停止录屏时末尾一小段声音可能丢失的问题，也修复了文字识别菜单未关闭时截图退出异常的问题。\n- 改进了崩溃报告，让排查录屏、文字识别等功能的问题更容易。",
+        "en": "- MP4 recording exports now offer compression presets. Higher compression can save disk space and may take longer to export.\n- You can now save larger and longer screenshots. Very wide and very tall thumbnails are easier to select in screenshot history.\n- Fixed audio that could get cut off when you stopped recording and a capture issue when a text recognition menu was left open.\n- Improved crash reports to make recording, text recognition, and other issues easier to diagnose."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.8.0_snow-shot",
       "version": "1.8.0",
