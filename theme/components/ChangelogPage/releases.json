@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-08T22:52:20.387Z",
+  "syncedAt": "2026-12-09T15:48:59.399Z",
   "releases": [
+    {
+      "tag": "v1.8.2_snow-shot",
+      "version": "1.8.2",
+      "name": "Snow Shot 1.8.2",
+      "publishedAt": "2026-12-09T15:25:30Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.8.2_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 修复了 macOS 上选择录屏区域后，选框偶尔移到错误位置的问题。\n- 改进了 Windows 全屏窗口识别，让全屏时暂停快捷键的设置更可靠。\n- 确认对话框现在支持按 Enter 执行默认操作。\n- Windows 崩溃报告现在能提供更完整的信息，方便排查意外退出。",
+        "en": "- Fixed an issue that could move the selected recording area to the wrong position on macOS.\n- Improved Windows full-screen detection so the option to pause shortcuts works more reliably.\n- Press Enter in confirmation dialogs to run the default action.\n- Windows crash reports now include more context to help diagnose unexpected exits."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.8.1_snow-shot",
       "version": "1.8.1",
