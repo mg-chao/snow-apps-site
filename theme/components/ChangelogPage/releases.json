@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-09T15:48:59.399Z",
+  "syncedAt": "2026-12-10T18:56:45.539Z",
   "releases": [
+    {
+      "tag": "v1.8.3_snow-shot",
+      "version": "1.8.3",
+      "name": "Snow Shot 1.8.3",
+      "publishedAt": "2026-12-10T18:37:08Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.8.3_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 选择录屏区域时，按 `Ctrl+A`（macOS 上为 `⌘A`）可选中鼠标所在的整块屏幕，再按一次可选中所有屏幕。\n- 全屏跟随鼠标录屏时，可以录下鼠标当前所在的整块屏幕。跨屏时，录屏工具栏和鼠标效果会保持在对应屏幕内。\n- 截图标注中的文字编辑更流畅，导出时会保留刚修改的文字和样式。图片编辑器也会更清楚地说明保存失败的原因。",
+        "en": "- While choosing a recording area, press `Ctrl+A` (`⌘A` on macOS) to select the entire display under the pointer. Press it again to select all displays.\n- Full-screen Follow Mouse recording can now capture the entire display under the pointer. The recording toolbar and cursor effects stay within the appropriate display when you switch screens.\n- Text annotations edit more smoothly, and exports include your latest text and style edits. The image editor also gives clearer messages when a save fails."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.8.2_snow-shot",
       "version": "1.8.2",
