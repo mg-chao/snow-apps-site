@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-10T18:56:45.539Z",
+  "syncedAt": "2026-12-11T15:20:42.269Z",
   "releases": [
+    {
+      "tag": "v1.8.4_snow-shot",
+      "version": "1.8.4",
+      "name": "Snow Shot 1.8.4",
+      "publishedAt": "2026-12-11T15:00:01Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.8.4_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 录屏和剪辑现在可以排队导出。导出时可以继续录屏，随时查看进度、取消任务或重试失败的导出。\n- 编辑智能擦除标记时，现在可以看到擦除范围。\n- 调整了图片编辑器侧栏的间距，避免滚动条遮挡控件。",
+        "en": "- Recordings and clips now export in a queue. You can keep recording while an export runs, check its progress, cancel it, or retry a failed export.\n- Smart Erase shows the affected area while you edit it.\n- The image editor leaves more room beside the scrollbar so it stays clear of the controls."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.8.3_snow-shot",
       "version": "1.8.3",
