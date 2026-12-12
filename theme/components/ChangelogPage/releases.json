@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-11T15:20:42.269Z",
+  "syncedAt": "2026-12-12T20:47:26.176Z",
   "releases": [
+    {
+      "tag": "v1.8.5_snow-shot",
+      "version": "1.8.5",
+      "name": "Snow Shot 1.8.5",
+      "publishedAt": "2026-12-12T20:27:44Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.8.5_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 截图选区的描边和阴影可以分别调整偏移。缩放或旋转后的动图可以导出为 APNG。\n- 改善了拖动置顶图片和标注时的选区与光标表现。在 Windows 上，跨不同缩放比例的屏幕拖动更准确，手写笔拖动也更跟手。\n- 修复了部分 Windows 对话框的激活问题，并提高了 macOS 上文字识别模型下载的兼容性。",
+        "en": "- Adjust border and shadow offsets independently on screenshot selections. Export resized or rotated animations as APNG.\n- Dragging pinned images and annotations now preserves the selection and cursor state. On Windows, dragging is more accurate across displays with different scaling and follows pen input more closely.\n- Fixed an activation issue in some Windows dialogs and improved text recognition model downloads on macOS."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.8.4_snow-shot",
       "version": "1.8.4",
