@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-12T20:47:26.176Z",
+  "syncedAt": "2026-12-13T16:54:54.833Z",
   "releases": [
+    {
+      "tag": "v1.8.6_snow-shot",
+      "version": "1.8.6",
+      "name": "Snow Shot 1.8.6",
+      "publishedAt": "2026-12-13T16:35:24Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.8.6_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 普通截图、当前屏幕截图和活动窗口截图现在可以分别设置是否显示鼠标光标。\n- 复制文字识别结果时，识别预览会保留在屏幕上。\n- 切换标注工具后，样式控件能正确恢复。轮廓预览会显示所选颜色，高亮叠加也更准确。\n- 如果你使用 MCP 自动化，截图和文档重截现在遵循应用中的光标设置。请从调用参数中移除 **capture_cursor**。",
+        "en": "- Choose whether to show the mouse cursor separately for regular, current-screen, and active-window screenshots.\n- The text recognition preview stays visible when you copy recognized text.\n- Annotation style controls recover when you switch tools, outline previews show the selected color, and overlapping highlights blend correctly.\n- If you use MCP automation, screenshots and document recaptures now follow the app’s cursor settings. Remove **capture_cursor** from your calls."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.8.5_snow-shot",
       "version": "1.8.5",
