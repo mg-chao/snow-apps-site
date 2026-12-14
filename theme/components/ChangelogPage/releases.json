@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-13T16:54:54.833Z",
+  "syncedAt": "2026-12-14T21:46:19.805Z",
   "releases": [
+    {
+      "tag": "v1.8.7_snow-shot",
+      "version": "1.8.7",
+      "name": "Snow Shot 1.8.7",
+      "publishedAt": "2026-12-14T21:27:13Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.8.7_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- Snow Shot 和 Mini 换上了新图标。「关于」页面更容易查看版本、更新日志和下载进度。\n- 截图工具栏会标出包含多个工具的按钮，切换标注模式时样式控件保持原位。拖动时也更不容易误触快捷键。\n- 清理历史记录时会保留隐藏的贴图，重新显示后仍可继续使用。\n- Snow Shot 优化了 macOS 上的录屏和视频导出。精简 MP4 导出会按所选预设压缩，硬件编码也能保留间隔不均匀的画面时序。",
+        "en": "- Snow Shot and Mini have new app icons. The About page makes it easier to find the version, changelog, and update download progress.\n- The screenshot toolbar marks buttons that contain multiple tools. Style controls stay put when you switch annotation modes, and dragging is less likely to trigger a shortcut by accident.\n- Hidden pinned images are kept when history is cleaned up, so you can show them again later.\n- Snow Shot improves screen recording and video export performance on macOS. Compact MP4 exports follow the selected preset, and hardware encoding preserves the timing of unevenly spaced frames."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.8.6_snow-shot",
       "version": "1.8.6",
