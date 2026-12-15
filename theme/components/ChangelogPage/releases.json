@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-14T21:46:19.805Z",
+  "syncedAt": "2026-12-15T18:14:48.804Z",
   "releases": [
+    {
+      "tag": "v1.8.8_snow-shot",
+      "version": "1.8.8",
+      "name": "Snow Shot 1.8.8",
+      "publishedAt": "2026-12-15T17:55:46Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.8.8_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 图像编辑器支持自定义操作工具栏，macOS 上移过工具栏时鼠标指针也会正确更新。\n- 轮盘菜单可以调整按钮大小，登录后可跨设备同步布局和设置。贴图裁剪也可以自定义确认和取消快捷键。\n- Windows 窗口捕获启动更快，跨屏截图和滚动截图的选区边框对得更准。\n- 文字识别结果在复杂背景上更清晰，导出时也能保留完整的文字区域。",
+        "en": "- Customize the image editor’s action toolbar. On macOS, the pointer now updates correctly as you move across the toolbar.\n- Resize wheel menu buttons and sync the menu layout and settings across devices when signed in. You can also set your own shortcuts to apply or cancel a pinned-image crop.\n- Windows window capture starts faster. Selection borders line up more accurately in multi-display and scrolling captures.\n- Recognized text is easier to read on busy backgrounds, and exports preserve the full text area."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.8.7_snow-shot",
       "version": "1.8.7",
