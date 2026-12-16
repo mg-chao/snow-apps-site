@@ -11,7 +11,6 @@ import {
   usePreviewOs,
 } from '../../platform';
 import {
-  ApplicationTitleBarIcon,
   DisabledIcon,
   DownIcon,
   EyeIcon,
@@ -679,8 +678,13 @@ function TitleBar({ os }: { os: PreviewOs }) {
           />
         </div>
       ) : (
-        <ApplicationTitleBarIcon
+        <img
+          src="/images/app-icon-titlebar.svg"
           className="snow-app-sys-icon"
+          alt=""
+          width="24"
+          height="24"
+          draggable={false}
           data-capture-target=""
         />
       )}
