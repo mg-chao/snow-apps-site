@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-15T18:14:48.804Z",
+  "syncedAt": "2026-12-16T23:17:47.479Z",
   "releases": [
+    {
+      "tag": "v1.8.9_snow-shot",
+      "version": "1.8.9",
+      "name": "Snow Shot 1.8.9",
+      "publishedAt": "2026-12-16T22:58:22Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.8.9_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 矩形和画笔马赛克支持纯色遮盖，可自定义颜色和透明度。\n- 录屏时可单独调整摄像头帧率。视频导出会保留编码设置，减少再次压缩造成的画质损失，并修复部分 GIF 导出的边缘问题。\n- 录屏导出后可以直接在文件管理器中查看最新文件，或清空当前录制状态以开始下一次录制。\n- 滚动截图缩略图会跟随当前查看位置。修复了截图偶尔拍到提示层、编辑工具栏超出屏幕以及点击历史卡片时选不中的问题。",
+        "en": "- Rectangle and brush mosaic tools now support solid covers with a custom color and opacity.\n- Set the webcam frame rate separately when recording. Video exports preserve encoding settings and reduce quality loss when re-encoding. This release also fixes edge issues in some GIF exports.\n- Open the latest recording export in your file manager, or clear the current recording session to start again.\n- Scrolling capture thumbnails follow the current view. This release also fixes prompts appearing in screenshots, the editor toolbar extending off-screen, and clicks failing to select history cards."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.8.8_snow-shot",
       "version": "1.8.8",
