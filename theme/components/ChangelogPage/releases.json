@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-16T23:17:47.479Z",
+  "syncedAt": "2026-12-17T21:56:09.623Z",
   "releases": [
+    {
+      "tag": "v1.9.0_snow-shot",
+      "version": "1.9.0",
+      "name": "Snow Shot 1.9.0",
+      "publishedAt": "2026-12-17T21:42:02Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.9.0_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 在标注工具栏的描边宽度上滚动鼠标滚轮或滑动触控板，即可调整宽度，也可以直接输入数值。\n- 修复多行文字标注的背景显示异常。\n- 导出的图片和 PDF 现在会继承目标文件夹的访问权限，方便保存到共享文件夹。\n- 高分屏截图设置现在会更清楚地提示缩小图片可能导致模糊。",
+        "en": "- Adjust outline width in the annotation toolbar with your mouse wheel or trackpad, or enter a value directly.\n- Fixed background rendering for multiline text annotations.\n- Exported images and PDFs now inherit access permissions from the destination folder, making it easier to save to shared folders.\n- The high-DPI capture setting now makes it clearer that scaling images down can make them look blurry."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.8.9_snow-shot",
       "version": "1.8.9",
