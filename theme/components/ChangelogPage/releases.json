@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-17T21:56:09.623Z",
+  "syncedAt": "2026-12-19T20:43:49.459Z",
   "releases": [
+    {
+      "tag": "v1.9.1_snow-shot",
+      "version": "1.9.1",
+      "name": "Snow Shot 1.9.1",
+      "publishedAt": "2026-12-19T20:36:34Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.9.1_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 拼图新增横向和纵向的网格与瀑布流布局，还能直接从预览图中吸取背景色。\n- 复制识别或翻译结果时，可以先关闭截图窗口。处理较久时会显示提示，结果不会覆盖你随后复制的内容。\n- Windows 录屏更流畅，MP4 中的彩色文字和细线更清晰。导出 GIF、APNG 和 WebP 动图也更快。\n- 切换键盘布局后，应用内快捷键仍在原来的按键位置。你也可以设置从贴图空白处拖动时是否框选文字。",
+        "en": "- Arrange collages in horizontal or vertical grids or masonry layouts. Pick a background color right from the preview.\n- Close the capture window while Snow Shot copies recognized or translated text. You’ll see a message if it takes a while, and the result won’t overwrite anything you copy in the meantime.\n- Recording is smoother on Windows. Colored text and fine lines look sharper in MP4 videos, and GIF, APNG and WebP animations export faster.\n- In-app shortcuts stay on the same keys when you switch keyboard layouts. You can also choose whether dragging from a blank area on a pinned image selects text."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.9.0_snow-shot",
       "version": "1.9.0",
