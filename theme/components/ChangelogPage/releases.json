@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-20T23:22:23.426Z",
+  "syncedAt": "2026-12-21T23:22:58.222Z",
   "releases": [
+    {
+      "tag": "v1.9.3_snow-shot",
+      "version": "1.9.3",
+      "name": "Snow Shot 1.9.3",
+      "publishedAt": "2026-12-21T23:17:57Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.9.3_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 橡皮擦新增「智能擦除」，可更方便地去除截图或贴图中的多余内容。\n- 滚动截图支持反向自动滚动，横向和纵向均可调整方向。\n- 首次开启识别后立即复制时增加确认提示，避免意外结束截图。\n- 支付二维码过期或需要更换时，可以直接生成新的二维码。\n- 修复拼图、图片分割、压缩及保存导出窗口的布局问题，优化录屏采集、缩放和叠加效果的性能。",
+        "en": "- Smart erase is now available in the eraser toolbar to remove unwanted content from screenshots and pinned images.\n- Reverse the automatic scroll direction in both horizontal and vertical scrolling capture.\n- A confirmation prompt when first enabling immediate OCR copying helps prevent accidentally closing a screenshot.\n- Generate a new payment QR code when the current one expires or needs replacing.\n- Fixed layout issues in collage, image splitting, compression, and export dialogs. Improved recording capture, resizing, and overlay performance."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.9.2_snow-shot",
       "version": "1.9.2",
