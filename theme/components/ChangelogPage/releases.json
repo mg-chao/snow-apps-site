@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-21T23:22:58.222Z",
+  "syncedAt": "2026-12-22T17:59:12.586Z",
   "releases": [
+    {
+      "tag": "v1.9.4_snow-shot",
+      "version": "1.9.4",
+      "name": "Snow Shot 1.9.4",
+      "publishedAt": "2026-12-22T17:54:45Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.9.4_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 图片编辑新增 90° 旋转、水平和垂直翻转、还原方向功能，支持撤销和重做。\n- 优化滚动截图的拼接和预览速度，提升长截图及反向滚动时的流畅度。\n- 修复矩形橡皮擦拖动时缺少预览边框的问题。\n- 改进保存时的文件覆盖确认，修复导出图片中角度标注的字体与预览不一致的问题。",
+        "en": "- Rotate images by 90°, flip them horizontally or vertically, or reset their orientation in the image editor, with undo and redo.\n- Faster stitching and previews for scrolling capture, especially for long captures and changes in scroll direction.\n- Fixed the missing preview outline when dragging the rectangular eraser.\n- Improved file overwrite confirmation and fixed angle annotation fonts in exported images to match the preview."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.9.3_snow-shot",
       "version": "1.9.3",
