@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-22T17:59:12.586Z",
+  "syncedAt": "2026-12-23T19:18:10.532Z",
   "releases": [
+    {
+      "tag": "v1.9.5_snow-shot",
+      "version": "1.9.5",
+      "name": "Snow Shot 1.9.5",
+      "publishedAt": "2026-12-23T19:13:21Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.9.5_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 新增「上一次截图选区」快捷操作，可快速截取相同区域，也可自动保存、贴图或上传。\n- 优化截图启动与智能选区响应，修复快速拖动时选区被延迟的识别结果打断的问题。\n- 改进 macOS 截图、滚动截图和录屏的启动稳定性，减少反复截图时的内存占用。\n- 修复截图结束后工具栏按钮仍显示悬停状态的问题，并改善应用重复启动时的检测。",
+        "en": "- Repeat the last screenshot selection to capture the same area again, with options to auto-save, pin or upload it.\n- Improved screenshot startup and smart selection responsiveness, including a fix for delayed detection interrupting an active selection.\n- Improved macOS screenshot, scrolling capture and recording startup reliability, and reduced memory use during repeated captures.\n- Fixed toolbar buttons staying highlighted after capture and improved detection of an already-running app."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.9.4_snow-shot",
       "version": "1.9.4",
