@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-23T19:18:10.532Z",
+  "syncedAt": "2026-12-24T21:39:34.679Z",
   "releases": [
+    {
+      "tag": "v1.9.6_snow-shot",
+      "version": "1.9.6",
+      "name": "Snow Shot 1.9.6",
+      "publishedAt": "2026-12-24T21:20:17Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.9.6_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 复制截图后立即贴图，能正确贴出刚截的图片。\n- 一次关闭多张贴图更流畅，重新编辑时能更快恢复上次的标注。\n- 改进滚动截图的编辑体验，修复读取图片失败时无法继续编辑的问题。\n- macOS 上启动截图时，选区界面出现得更快。",
+        "en": "- Pinning right after copying a screenshot now shows the image you just captured.\n- Closing multiple pinned images is smoother, and reopening edits restores annotations faster.\n- Improved editing for scrolling screenshots and fixed a problem that could interrupt editing when an image failed to load.\n- The selection overlay opens faster when you start a screenshot on macOS."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.9.5_snow-shot",
       "version": "1.9.5",
