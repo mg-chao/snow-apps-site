@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-24T21:39:34.679Z",
+  "syncedAt": "2026-12-26T18:34:50.867Z",
   "releases": [
+    {
+      "tag": "v1.9.7_snow-shot",
+      "version": "1.9.7",
+      "name": "Snow Shot 1.9.7",
+      "publishedAt": "2026-12-26T18:20:41Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.9.7_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 鼠标悬停在工具栏按钮上时，快捷键更醒目。将「工具提示延迟」设为「立即」，首次悬停也能马上看到提示。\n- 标注工具的线宽预览现在与画布上实际画出的粗细一致。\n- Windows 截图和录屏中的鼠标指针大小现在与屏幕上看到的一致，包括放大后的指针。",
+        "en": "- Keyboard shortcuts are easier to spot when you hover over toolbar buttons. Set **Tooltip delay** to **Immediate** to see the first tip without waiting.\n- The line width preview now matches the strokes you draw on the canvas.\n- Windows screenshots and recordings now show the pointer at its on-screen size, even when you’ve enlarged it."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.9.6_snow-shot",
       "version": "1.9.6",
