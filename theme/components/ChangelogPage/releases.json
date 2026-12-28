@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-27T20:25:14.783Z",
+  "syncedAt": "2026-12-28T22:59:26.993Z",
   "releases": [
+    {
+      "tag": "v1.9.9_snow-shot",
+      "version": "1.9.9",
+      "name": "Snow Shot 1.9.9",
+      "publishedAt": "2026-12-28T22:55:15Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.9.9_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 截图后，可直接选择其他应用打开图片。\n- 录屏前可以选择要使用的麦克风。\n- 画图时，十字光标会预览当前笔触，方便对准起笔位置。\n- 设置中新增了全局快捷键提示，修复了标注时的快捷键冲突和 macOS 上光标显示异常的问题。",
+        "en": "- Open a screenshot directly in another app of your choice.\n- Choose which microphone to use before recording.\n- Preview your brush stroke at the crosshair to see where it will land.\n- Settings now offers tips for global shortcuts. We also fixed conflicting annotation shortcuts and cursor glitches on macOS."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.9.8_snow-shot",
       "version": "1.9.8",
