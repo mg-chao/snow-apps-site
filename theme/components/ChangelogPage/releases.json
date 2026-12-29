@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-28T22:59:26.993Z",
+  "syncedAt": "2026-12-29T21:54:50.099Z",
   "releases": [
+    {
+      "tag": "v1.10.0_snow-shot",
+      "version": "1.10.0",
+      "name": "Snow Shot 1.10.0",
+      "publishedAt": "2026-12-29T21:50:36Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.10.0_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 每张贴图都能单独记住「快速选择文本」开关。开启后，即使隐藏了识别结果，也能直接选中文字。\n- 可为贴图设置「复制到剪贴板并关闭」和「复制文本」快捷键。选中多张贴图时，能按选择顺序一次复制所有文字。\n- Windows 便携版默认将设置和数据保存在程序目录。移动整个文件夹，就能一起带走。\n- 主窗口打开更快，macOS 截图响应也更快。\n- 裁剪圆角或不规则截图时，填充色不再超出边缘。",
+        "en": "- Each pinned image remembers its Quick text selection setting. Turn it on to select text even when recognition results are hidden.\n- Set shortcuts to copy and close a pin or copy its text. Select several pins to copy their text in the order you selected them.\n- Windows portable builds now keep settings and data in the app folder by default. Move the whole folder to take them with you.\n- The main window opens faster, and screenshots are quicker on macOS.\n- When you crop a screenshot, the fill color stays inside rounded corners and irregular edges."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.9.9_snow-shot",
       "version": "1.9.9",
