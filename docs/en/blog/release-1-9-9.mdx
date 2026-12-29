@@ -1,0 +1,78 @@
+---
+title: "What’s new in Snow Shot from 1.6.0 to 1.9.9?"
+description: "Compare screenshots taken before and after a refresh, cut rows out of a long capture, copy a ticket number with OCR and record a second take while the first exports."
+blog: true
+date: "2026-12-29"
+category: "releases"
+productVersion: "1.9.9"
+platforms: "Windows / macOS · Full / Mini"
+related: ["release-1-6-0", "scrolling-capture-fixes", "ocr-troubleshooting"]
+sidebar: false
+releaseDate: "2026-12-28T22:55:15Z"
+---
+
+# What’s new in Snow Shot from 1.6.0 to 1.9.9?
+
+“I just approved this ticket. Why did it go back to Pending when I refreshed the page?”
+
+By the time you think to take a screenshot, the word “Approved” is gone. Try again, this time capturing the ticket number and status together before you refresh. If you've upgraded from Snow Shot 1.6.0 to 1.9.9, one shortcut takes a second screenshot in exactly the same spot.
+
+## Capture the same area twice {#repeat-selection}
+
+In the main window, open **Global shortcuts** and assign a key combination to **Last screenshot selection**, added in 1.9.5. Select the ticket number and status as usual, copy the screenshot and paste it into a draft message. Leave the window in place and keep the same zoom level. Refresh the page, press your new shortcut and paste again.
+
+![Before and after a refresh, the same selection shows ticket DEMO-042 changing from Approved to Pending](/images/blog/en/last-selection-199.webp)
+
+*Illustration. Including the ticket number in both shots makes it clear you're comparing the same ticket.*
+
+The shortcut captures whatever is on screen in that area now. **If the previous selection is unavailable, Snow Shot captures the focused window.** If you paste a whole window, select the area again and check what's in the image before sending it.
+
+If you do this often, pair the shortcut with **Export tasks**, introduced in 1.6.1. In Settings, find **Run after copying a screenshot** and select **Auto-save (Last screenshot selection)**. Each time you use the shortcut, you get a file as well as a copy on the clipboard.
+
+To compare the two shots, switch **Screenshot history** to grid view, select both images and drag them together into an app that accepts images. You can also use [Image stitching](../guides/image-editing/collage.mdx) to put them side by side in one picture.
+
+## Show where you skipped a few rows {#crop-rows}
+
+When you open the activity log, you're often looking at the latest entry. Since 1.9.3, you can start a [scrolling screenshot](../guides/capture/scrolling.mdx) at the bottom and scroll up automatically. For a wide table, you can also scroll from right to left.
+
+Suppose you want to compare the status at 10:02 and 10:05. In between, someone added a note and a file. Hover over the save button on the screenshot toolbar to open its group, then choose **Image editing**. The **Vertical crop** tool, added in 1.7.0, removes entire rows across the image. Use **Horizontal crop** to remove columns from a wide table.
+
+![The crop toolbar with Torn Paper selected, followed by the effect size slider and gap colors](/images/blog/en/crop-toolbar-199.webp)
+
+Since 1.9.8, you can choose **Torn Paper** before dragging from the top of the note row to the bottom of the file row. Release the mouse to join the two remaining sections. You can also choose **Sawtooth** or **Wave**. Snow Shot remembers the edge style and gap color for your next edit.
+
+![Removing the note at 10:03 and the file at 10:04 leaves a torn edge between the entries at 10:02 and 10:05](/images/blog/en/crop-rows-199.webp)
+
+*Illustration. The blue edge tells the reader there were other entries in between. Keep the complete log handy in case those entries help explain the change.*
+
+To circle a timestamp, hover over the stroke width control and scroll to adjust it. In 1.9.9 the crosshair previews your brush stroke before you draw. If you prefer to finish the image in another editor, choose **Open in another app** from the save group on the screenshot toolbar.
+
+## Paste a searchable ticket number into the message {#copy-text}
+
+If someone sends you a picture of the ticket, you can still use the approach from 1.6.0. Run text recognition on the whole image, then select and copy just the number. If you frequently need a single ID, try **Copy immediately after recognition**, added in 1.9.2.
+
+![Copy immediately after recognition checked at the right end of the text recognition toolbar](/images/blog/en/copy-after-ocr-199.webp)
+
+Check this option on the **Text recognition** toolbar and confirm the first time you enable it. Next time, select just `DEMO-042`. The screenshot window closes as soon as you start recognition. Switch back to your chat and paste when the text is ready. If you copy the ticket link while you're waiting, the result won't overwrite it.
+
+Want to double-check the letter O and the zero before you copy? In the screenshot settings, set **Auto execute after text recognition** to **No action**. Mini hides the recognition button by default. You can [add it to the screenshot toolbar](../guides/recognition/models.mdx).
+
+Reading a ticket in another language? Since 1.7.6, you can edit the translation directly on the screenshot in the **Full edition**. For example, you can put back the product name your team uses.
+
+## Record a second take while the first exports {#record-again}
+
+Your teammate looks at the screenshots and asks, “Did you click anything else before you refreshed?” A short recording can answer that.
+
+In our [look at 1.6.0](./release-1-6-0.mdx), we showed how to make the recording frame follow your mouse. This time, open **Screen recording** and keep the frame fixed around the button and the ticket status so both stay in view.
+
+To capture a whole display, try the shortcut added in 1.8.3. While choosing the area, press **Ctrl+A** (**⌘A** on Mac) once to select the display under the pointer, or twice to include all displays.
+
+For narration, choose MP4 and turn on the microphone. In 1.9.9 you can choose your headset or built-in mic under **Microphone device** in recording settings. If you refresh with the keyboard, enable [Show keystrokes in recording](../guides/recording/effects.md) so viewers can see when you press the key. Since 1.9.8, repeated presses of the same key appear together with a count.
+
+Try one take at your usual pace. On the second, pause before refreshing so your teammate can read “Approved.” Since 1.8.4, you can queue the first take for export and start recording the second straight away. Check progress later and retry an individual export if it fails.
+
+Now the message itself can be short.
+
+> Ticket DEMO-042 showed Approved at 10:02. When I refreshed at 10:05, it went back to Pending. The screenshots show the before and after, and the video shows where I clicked.
+
+[Download Snow Shot](../download.mdx) · [Read the changelog](../changelog.mdx) · [1.9.9 release notes](https://github.com/mg-chao/snow-shot/releases/tag/v1.9.9_snow-shot)
