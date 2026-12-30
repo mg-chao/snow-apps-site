@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-29T21:54:50.099Z",
+  "syncedAt": "2026-12-30T22:37:30.863Z",
   "releases": [
+    {
+      "tag": "v1.10.1_snow-shot",
+      "version": "1.10.1",
+      "name": "Snow Shot 1.10.1",
+      "publishedAt": "2026-12-30T22:33:26Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.10.1_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 滚动截图支持精确裁剪，方便去掉多余的页眉和边缘。\n- 录屏时可调节麦克风降噪强度，文字标注到达录制区域边缘时会自动换行。\n- 可在指定应用中暂停全局快捷键和鼠标手势，避免操作冲突。\n- 标注时可选择十字光标样式，也可以关闭光标旁的笔画预览。\n- Windows 上的各个工具会分别记住窗口置顶设置。",
+        "en": "- Crop scrolling screenshots precisely to remove extra headers and margins.\n- Adjust microphone noise reduction when recording. Text annotations now wrap at the edge of the recording area.\n- Pause global shortcuts and mouse gestures in selected apps to avoid conflicts.\n- Choose a crosshair style or hide the stroke preview beside the cursor while annotating.\n- On Windows, each tool remembers its own always-on-top setting."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.10.0_snow-shot",
       "version": "1.10.0",
