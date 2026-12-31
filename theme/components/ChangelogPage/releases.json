@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-30T22:37:30.863Z",
+  "syncedAt": "2026-12-31T19:18:08.263Z",
   "releases": [
+    {
+      "tag": "v1.10.2_snow-shot",
+      "version": "1.10.2",
+      "name": "Snow Shot 1.10.2",
+      "publishedAt": "2026-12-31T19:13:22Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.10.2_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 在截图历史中收藏常用截图，随时筛选查看。自动清理会保留收藏的截图。\n- 识别文字后，可将选中文字或全文一键转为大写、小写或标题式大小写。\n- 截图中的识别文字更接近原文颜色，浅色文字也更清晰。\n- 截取单个区域时，透明部分会保持透明。\n- 在 125% 或 150% 显示缩放下，拖动贴图更平稳。\n- 修复了 macOS 上鼠标移过工具栏空隙时悬停失效、多屏截图时键盘操作无响应的问题。",
+        "en": "- Mark screenshots as favorites to find them quickly in History. Automatic cleanup keeps your favorites.\n- After text recognition, switch a selection or all the text to uppercase, lowercase, or title case.\n- Recognized text on screenshots stays closer to its original color, and faint text is easier to read.\n- Transparent areas stay transparent when you capture a single region.\n- Pinned screenshots move more smoothly at 125% and 150% display scaling.\n- On macOS, moving across toolbar gaps no longer interrupts hover feedback. Keyboard selection is more reliable with multiple displays."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.10.1_snow-shot",
       "version": "1.10.1",
