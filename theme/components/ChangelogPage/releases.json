@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2026-12-31T19:18:08.263Z",
+  "syncedAt": "2027-01-01T19:07:49.070Z",
   "releases": [
+    {
+      "tag": "v1.10.3_snow-shot",
+      "version": "1.10.3",
+      "name": "Snow Shot 1.10.3",
+      "publishedAt": "2027-01-01T19:00:16Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.10.3_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- 切换标注工具后，工具栏会记住每组工具中上次选用的那一项。\n- 绘制圆角箭头时，箭头与线条衔接更自然，悬停时的轮廓也更准确。\n- 文字识别的设置说明更清楚了。开启硬件加速后若无法识别文字，可尝试关闭该选项。\n- macOS 上按需监听鼠标和键盘，减少空闲时的后台活动。新增显示器检测失败和唤醒日志，方便排查截图问题。",
+        "en": "- The toolbar remembers your last choice in each tool group when you switch tools.\n- Rounded arrowheads line up with their shafts, and hover outlines follow the arrow more closely.\n- Settings now explains what to do if text recognition stops working after you enable hardware acceleration.\n- On macOS, mouse and keyboard monitoring runs on demand to reduce background activity. New logs help diagnose display detection problems after wake."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.10.2_snow-shot",
       "version": "1.10.2",
