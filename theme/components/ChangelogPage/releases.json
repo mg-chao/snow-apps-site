@@ -1,7 +1,23 @@
 {
   "source": "https://github.com/mg-chao/snow-shot/releases",
-  "syncedAt": "2027-01-01T19:07:49.070Z",
+  "syncedAt": "2027-01-02T19:54:21.123Z",
   "releases": [
+    {
+      "tag": "v1.10.4_snow-shot",
+      "version": "1.10.4",
+      "name": "Snow Shot 1.10.4",
+      "publishedAt": "2027-01-02T19:48:02Z",
+      "url": "https://github.com/mg-chao/snow-shot/releases/tag/v1.10.4_snow-shot",
+      "prerelease": false,
+      "notes": {
+        "zh": "- Windows 上可将 Snow Shot 或 Mini 设为默认截图应用，按 Win + Shift + S 即可截图。\n- 图片可以按 1° 步进旋转。需要继续编辑时，可将标注合并到图片中，合并后也能撤销。\n- 常用的线宽、标注大小和水印字号都能自定义。\n- 截图和拼图导出 PDF 时，都能设置纸张大小、方向和页边距。\n- 修复 Mac 唤醒后可能无法正确识别显示器尺寸的问题。",
+        "en": "- Set Snow Shot or Mini as your default screen clipping app on Windows to capture with Win + Shift + S.\n- Rotate images in 1° steps. You can also merge annotations into the image and undo the merge.\n- Customize your favorite line widths, annotation sizes and watermark font sizes.\n- Choose paper size, orientation and margins when exporting screenshots or collages to PDF.\n- Fixed a Mac issue that could cause Snow Shot to read the wrong display size after wake."
+      },
+      "notesLanguage": {
+        "zh": "zh",
+        "en": "en"
+      }
+    },
     {
       "tag": "v1.10.3_snow-shot",
       "version": "1.10.3",
